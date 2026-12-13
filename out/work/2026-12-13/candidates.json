@@ -1,0 +1,642 @@
+{
+  "scanned_posts": 95,
+  "source": "github",
+  "scanned_label": "95 repos surfaced across GitHub trending + new-repo search",
+  "candidates": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "mentions": 2,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "mentions": 2,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "CopilotKit/OpenBot",
+      "mentions": 2,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "mentions": 2,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "mentions": 2,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "weave-os/router",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+      ]
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "KKKKhazix/khazix-skills",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "MervinPraison/PraisonAI",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "NVIDIA/Megatron-LM",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "datahub-project/datahub",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "elder-plinius/OBLITERATUS",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "anthropics/claude-quickstarts",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "Ar9av/obsidian-wiki",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "karpathy/autoresearch",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "kaifcodec/user-scanner",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "mitmproxy/mitmproxy",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "google/skills",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml"
+      ]
+    },
+    {
+      "full_name": "genspark-ai/genoffice",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "spin311/epic-free-games-claim",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "Prism-Shadow/penguin-harness",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "EveryInc/compound-engineering-plugin",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "anthropics/claude-code",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "OpenCTI-Platform/opencti",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "EthanYoQ/Pagekin",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "awslabs/aidlc-workflows",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "davidondrej/cloudroom",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "BytePioneer-AI/codex-host",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "mentions": 1,
+      "sources": [
+        "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml"
+      ]
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "51bodila/quant-trading-math",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "QwenLM/Qwen-SVG",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "anshpay/simbox",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "anomalyco/tear",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "shengshu-ai/Vidu-S3",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "facebookresearch/universal-brain",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "liebridunin1973/meshmuse",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "warpdotdev/open-factory-spec",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "erkamyaman/sleepytoken",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "bunnymarcus/nano-banana-3-api",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "DominikScholz/walzer",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "weightspacelabs/theta",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "papapitufo/atlas",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "righrasliastif1987/quadsmith",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "petergpt/cpp-3d-styles",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Jaksenc/icon-design",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "bigedpauprof1983/commonvault",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Rover1218/PixelPerch",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "hejingzhouai/geminidock",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "erick-hj010/vpngate-auto-sub",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "seek0999v2/Polaris",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "10291124jcjc-dotcom/guiji-wedding-mv",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "ampdonortrolley/antimicrox-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "ActivistHide/BorderlessGaming-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Archmorattle/ExplorerPatcher-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "AdmiralForum50/QuickLook-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Archivelyafill/ludusavi-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "VoiceStudio-Labs/VoiceStudio",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "agentassistantrouter/r2modman-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "AreaScreenSteal/Optimizer-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "AlchemistModify/Sparrow-Wallet-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "vovanphuc/HarmoChrono",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "larpcity/larpcity-neo",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "LoreanXavier/WinCompositorGuard",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "Jaciezyt/bot-avatar",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    },
+    {
+      "full_name": "ShintoKosei/Opusetta",
+      "mentions": 1,
+      "sources": [
+        "github-search:created:>2026-12-06 stars:>=50"
+      ]
+    }
+  ]
+}
